@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="378 588 780 796" aria-hidden="true">
+<!-- Anyura login arch, layer "back", from the owner's art (design: plan D merged sign-in). -->
+<defs>
+    <clipPath id="frame-mask"><path d="M378 1422V978A390 390 0 0 1 1158 978V1422Z"/></clipPath>
+    <clipPath id="pane-mask"><path d="M444 1398V975A333 333 0 0 1 1110 975V1398Z"/></clipPath>
+    <clipPath id="city-mask"><rect x="444" y="1074" width="666" height="324"/></clipPath>
+    <linearGradient id="frame-paper" gradientUnits="userSpaceOnUse" x1="378" y1="1220" x2="1158" y2="682">
+      <stop offset="0" stop-color="#F3E7DE"/>
+      <stop offset=".53" stop-color="#F1E7E7"/>
+      <stop offset="1" stop-color="#EEE8F2"/>
+    </linearGradient>
+    <linearGradient id="frame-stripes" gradientUnits="userSpaceOnUse" x1="378" y1="1160" x2="1158" y2="750">
+      <stop offset="0" stop-color="#E1C2AD"/>
+      <stop offset=".48" stop-color="#E2C9CB"/>
+      <stop offset="1" stop-color="#DBCCE5"/>
+    </linearGradient>
+    <linearGradient id="window-paper" gradientUnits="userSpaceOnUse" x1="406" y1="872" x2="1068" y2="1098">
+      <stop offset="0" stop-color="#FAF4EE"/>
+      <stop offset=".48" stop-color="#F8F3F1"/>
+      <stop offset="1" stop-color="#F0EBF6"/>
+    </linearGradient>
+    <linearGradient id="morning-light" gradientUnits="userSpaceOnUse" x1="500" y1="846" x2="1100" y2="1190">
+      <stop offset="0" stop-color="#FFFAF2" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#FFFAF2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sill-line" gradientUnits="userSpaceOnUse" x1="378" y1="1410" x2="1158" y2="1410">
+      <stop offset="0" stop-color="#DEC9B9"/>
+      <stop offset=".48" stop-color="#E1D2D3"/>
+      <stop offset="1" stop-color="#DAD1E7"/>
+    </linearGradient>
+  </defs>
+<g id="arch">
+    <path d="M378 1422V978A390 390 0 0 1 1158 978V1422Z" fill="url(#frame-paper)"/>
+    <path d="M378 588H1158v6H378Z M378 600H1158v6H378Z M378 612H1158v6H378Z M378 624H1158v6H378Z M378 636H1158v6H378Z M378 648H1158v6H378Z M378 660H1158v6H378Z M378 672H1158v6H378Z M378 684H1158v6H378Z M378 696H1158v6H378Z M378 708H1158v6H378Z M378 720H1158v6H378Z M378 732H1158v6H378Z M378 744H1158v6H378Z M378 756H1158v6H378Z M378 768H1158v6H378Z M378 780H1158v6H378Z M378 792H1158v6H378Z M378 804H1158v6H378Z M378 816H1158v6H378Z M378 828H1158v6H378Z M378 840H1158v6H378Z M378 852H1158v6H378Z M378 864H1158v6H378Z M378 876H1158v6H378Z M378 888H1158v6H378Z M378 900H1158v6H378Z M378 912H1158v6H378Z M378 924H1158v6H378Z M378 936H1158v6H378Z M378 948H1158v6H378Z M378 960H1158v6H378Z M378 972H1158v6H378Z M378 984H1158v6H378Z M378 996H1158v6H378Z M378 1008H1158v6H378Z M378 1020H1158v6H378Z M378 1032H1158v6H378Z M378 1044H1158v6H378Z M378 1056H1158v6H378Z M378 1068H1158v6H378Z M378 1080H1158v6H378Z M378 1092H1158v6H378Z M378 1104H1158v6H378Z M378 1116H1158v6H378Z M378 1128H1158v6H378Z M378 1140H1158v6H378Z M378 1152H1158v6H378Z M378 1164H1158v6H378Z M378 1176H1158v6H378Z M378 1188H1158v6H378Z M378 1200H1158v6H378Z M378 1212H1158v6H378Z M378 1224H1158v6H378Z M378 1236H1158v6H378Z M378 1248H1158v6H378Z M378 1260H1158v6H378Z M378 1272H1158v6H378Z M378 1284H1158v6H378Z M378 1296H1158v6H378Z M378 1308H1158v6H378Z M378 1320H1158v6H378Z M378 1332H1158v6H378Z M378 1344H1158v6H378Z M378 1356H1158v6H378Z M378 1368H1158v6H378Z M378 1380H1158v6H378Z M378 1392H1158v6H378Z M378 1404H1158v6H378Z M378 1416H1158v6H378Z" clip-path="url(#frame-mask)" fill="url(#frame-stripes)"/>
+  </g>
+<g id="glass">
+    <path d="M444 1398V975A333 333 0 0 1 1110 975V1398Z" fill="url(#window-paper)"/>
+    <path d="M335 720 490 645 1116 1009 1116 1243 335 932Z" clip-path="url(#pane-mask)" fill="url(#morning-light)"/>
+  </g>
+</svg>

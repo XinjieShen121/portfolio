@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anyura on the waiting-room iPad | Serena Shen</title>
+<meta name="description" content="Self check-in that keeps patients private. Case study by Serena Shen.">
+<meta property="og:title" content="Anyura on the waiting-room iPad | Serena Shen"><meta property="og:description" content="Self check-in that keeps patients private. Case study by Serena Shen."><meta property="og:image" content="https://serena-shen.vercel.app/img/cover.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fcfbff">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add(matchMedia('(prefers-reduced-motion:reduce)').matches?'calm':'js')</script>
+<script src="main.js" defer></script>
+<noscript><style>.stage{height:auto}.pin{position:static;height:auto}.hero-t{position:static;padding:130px 20px 40px}.sky{position:relative}.stats{position:relative;padding-bottom:42vw}.frame,.float{display:none}</style></noscript>
+</head>
+<body>
+<nav aria-label="Main"><a href="index.html">Serena Shen</a><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="#contact">Contact</a></nav>
+<main><header class="case-top"><div class="card" style="--c:#dbe8fb;view-transition-name:case"><div class="txt"><h1>Self <span class=nb>check-in</span> that keeps patients private</h1><p>Anyura on the waiting-room iPad</p><dl class="kpi"><div><dt>details must match before anything shows</dt><dd data-n>2</dd></div><div><dt>staff accounts left open to clients</dt><dd data-n>0</dd></div></dl></div><div class="vis"><div class="sign" data-in><div class="pad"><img src="img/kiosk-sign.webp" width="1200" height="1200" alt="Consent form on a clinic iPad with a signature box" loading=lazy><svg class="ink" viewBox="0 0 1200 1200"><rect class="hit" x="378" y="859" width="784" height="172"/><path class="auto" pathLength="1" d="M452 965C462 930 472 902 488 902C503 902 484 932 488 948C494 968 512 972 526 960C538 950 545 950 552 960C560 970 572 966 584 948C592 934 600 922 606 914C612 936 612 956 626 955C642 954 648 950 658 958C672 968 686 962 692 946C698 966 716 968 726 950C732 938 738 922 744 910C750 936 752 954 772 954C800 954 824 948 850 944"/></svg></div></div><span class="hint">Sign it yourself</span></div></div></header>
+<div class="w"><dl class="facts"><div><dt>My role</dt><dd>Flow, interface, front end, server, database</dd></div><div><dt>Team</dt><dd>Built on a teammate’s QR check-in</dd></div><div><dt>Status</dt><dd>Merged November 2026</dd></div></dl>
+<section class="sec"><h2>The risk was the refresh button</h2><p>A client could be holding an iPad that is signed in to every record.</p><div class="vs body">
+<div class="panel" style="--c:#fdece6"><h3>First approach: hide the staff screen</h3><ol class="path two"><li>Staff hand over</li><li>Client refreshes</li><li class="bad">Staff account is back</li></ol></div>
+<div class="panel" style="--c:#e4edfc"><h3>What I built: sign staff out</h3><ol class="path two"><li>Staff hand over</li><li>Client refreshes</li><li class="lock">Still locked</li></ol></div></div></section>
+<section class="sec"><h2>Three steps for the client</h2><ul class="trio body" style="align-items:start">
+<li><div class="pad" style="margin-bottom:24px"><img src="img/kiosk-checkin.webp" width="720" height="720" alt="Check-in form asking for mobile number and date of birth" loading=lazy></div><h3>Check in</h3><p style="max-width:none">Phone and birthday must both match a visit today.</p></li>
+<li><div class="pad" style="margin-bottom:24px"><img src="img/kiosk-sign.webp" width="1200" height="1200" alt="Consent form with a signature box" loading=lazy></div><h3>Sign</h3><p style="max-width:none">Only their own missing forms appear.</p></li>
+<li><div class="pad" style="margin-bottom:24px"><img src="img/kiosk-unlock.webp" width="720" height="720" alt="Dialog asking staff for a PIN or password" loading=lazy></div><h3>Hand back</h3><p style="max-width:none">A PIN returns staff to the same visit.</p></li></ul></section>
+<section class="sec"><h2>One decision, one cost</h2><div class="vs body"><div class="panel" style="--c:#e4edfc"><span class="big">+1</span><p style="margin-top:14px;font-size:20px">step for staff: a PIN to take the iPad back</p></div><div class="panel" style="--c:#ebe6fc"><span class="big">0</span><p style="margin-top:14px;font-size:20px">ways back into the staff account by refreshing</p></div></div></section>
+<section class="sec" style="padding-top:0"><h2>Left for the product owner</h2><p>Session length, lost iPads and PIN lockout are clinic policy, so I listed them instead of guessing.</p></section>
+<a class="next" href="savorsync.html"><span>Next case</span><h2>Cook any cuisine with what your store sells&nbsp;<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></h2></a></div></main>
+<footer id="contact"><div class="w"><h2>Let’s talk</h2><div class="row"><p>Open to product design, UX, product management and front-end roles. English, Spanish, Mandarin.</p><div class="links"><a class="btn" href="https://www.linkedin.com/in/serenashen121">LinkedIn</a><a class="btn" href="https://github.com/XinjieShen121">GitHub</a></div></div></div><div class="night" data-in><svg viewBox="444 1074 666 324" aria-hidden="true"><image href="img/arch-far.svg" x="444" y="1074" width="666" height="324"/><image href="img/arch-near.svg" x="444" y="1074" width="666" height="324"/><rect class="lit" style="--i:0" x="684" y="1296" width="12" height="6"/><rect class="lit" style="--i:1" x="984" y="1284" width="12" height="6"/><rect class="lit" style="--i:2" x="444" y="1272" width="12" height="6"/><rect class="lit" style="--i:3" x="684" y="1272" width="12" height="6"/><rect class="lit" style="--i:4" x="1068" y="1260" width="12" height="6"/><rect class="lit" style="--i:5" x="1044" y="1236" width="12" height="6"/><rect class="lit" style="--i:6" x="1068" y="1212" width="12" height="6"/><rect class="lit" style="--i:7" x="1068" y="1188" width="12" height="6"/><rect class="lit" style="--i:8" x="1044" y="1164" width="12" height="6"/></svg></div><div class="cred"><div class="w"><p>All clinic names and records on screen are invented. Anyura and awwBeauty belong to their owners. SavorSync photos are from Wikimedia Commons: mapo tofu by Sichuanfoodlover (CC BY-SA 4.0); garlic by Ivar Leidus and ginger by HaJunkiyada (both CC BY-SA 4.0).</p></div></div></footer>
+</body>
+</html>

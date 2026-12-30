@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="378 588 780 796" aria-hidden="true">
+<!-- Anyura login arch, layer "sill", from the owner's art (design: plan D merged sign-in). -->
+<defs>
+    <clipPath id="frame-mask"><path d="M378 1422V978A390 390 0 0 1 1158 978V1422Z"/></clipPath>
+    <clipPath id="pane-mask"><path d="M444 1398V975A333 333 0 0 1 1110 975V1398Z"/></clipPath>
+    <clipPath id="city-mask"><rect x="444" y="1074" width="666" height="324"/></clipPath>
+    <linearGradient id="frame-paper" gradientUnits="userSpaceOnUse" x1="378" y1="1220" x2="1158" y2="682">
+      <stop offset="0" stop-color="#F3E7DE"/>
+      <stop offset=".53" stop-color="#F1E7E7"/>
+      <stop offset="1" stop-color="#EEE8F2"/>
+    </linearGradient>
+    <linearGradient id="frame-stripes" gradientUnits="userSpaceOnUse" x1="378" y1="1160" x2="1158" y2="750">
+      <stop offset="0" stop-color="#E1C2AD"/>
+      <stop offset=".48" stop-color="#E2C9CB"/>
+      <stop offset="1" stop-color="#DBCCE5"/>
+    </linearGradient>
+    <linearGradient id="window-paper" gradientUnits="userSpaceOnUse" x1="406" y1="872" x2="1068" y2="1098">
+      <stop offset="0" stop-color="#FAF4EE"/>
+      <stop offset=".48" stop-color="#F8F3F1"/>
+      <stop offset="1" stop-color="#F0EBF6"/>
+    </linearGradient>
+    <linearGradient id="morning-light" gradientUnits="userSpaceOnUse" x1="500" y1="846" x2="1100" y2="1190">
+      <stop offset="0" stop-color="#FFFAF2" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#FFFAF2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sill-line" gradientUnits="userSpaceOnUse" x1="378" y1="1410" x2="1158" y2="1410">
+      <stop offset="0" stop-color="#DEC9B9"/>
+      <stop offset=".48" stop-color="#E1D2D3"/>
+      <stop offset="1" stop-color="#DAD1E7"/>
+    </linearGradient>
+  </defs>
+<g id="sill">
+    <path d="M444 1398V975A333 333 0 0 1 1110 975V1398Z" fill="none" stroke="#FBF8F4" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M378 1410H1158V1416H378Z" fill="url(#sill-line)"/>
+  </g>
+</svg>
