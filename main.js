@@ -73,6 +73,12 @@ if(!calm){addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;t
 /* the welcome screen opens the form, as in the app */
 $$('.scr[data-demo]').forEach(s=>{const b=$('.welcome',s);b.onclick=()=>{const o=s.classList.toggle('open');b.setAttribute('aria-expanded',o);if(o)setTimeout(()=>s.classList.remove('open'),3200)}});
 
+/* pull the paper: it rolls down, then becomes the map */
+$$('.tilt').forEach(t=>{const s=$('.hello',t),b=$('.pullb',t.parentElement),m=$('.map',s);let on=false,used=false,tm;
+ const set=v=>{on=v;clearTimeout(tm);b.textContent=v?'Roll it up':'Pull the paper';m.setAttribute('aria-hidden',!v);const a=()=>{s.classList.toggle(v?'open':'pull',v);if(v)t.classList.add('on')};
+  s.classList.toggle(v?'pull':'open',v);if(!v)t.classList.remove('on');calm?a():tm=setTimeout(a,v?820:620)};
+ b.onclick=s.onclick=()=>{used=true;set(!on)};t.addEventListener('seen',()=>setTimeout(()=>used||set(true),2600))});
+
 /* ingredient swaps */
 $$('.swap').forEach(s=>{const bs=$$('.seg button',s),set=v=>{s.classList.toggle('on',v);bs.forEach((b,i)=>b.setAttribute('aria-pressed',i==v));$$('.flip',s).forEach(f=>[...f.children].forEach((c,i)=>c.setAttribute('aria-hidden',i!=v)))};
  bs.forEach((b,i)=>b.onclick=()=>set(i));set(0);s.addEventListener('seen',()=>setTimeout(()=>set(1),1100))});
