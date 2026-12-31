@@ -89,6 +89,21 @@ $$('.ink').forEach(svg=>{const hit=$('.hit',svg),auto=$('.auto',svg);let p=null,
  hit.addEventListener('pointermove',e=>{if(p){d+='L'+at(e);p.setAttribute('d',d)}});['pointerup','pointercancel'].forEach(n=>hit.addEventListener(n,()=>p=null));
  const c=svg.closest('.vis,.signwrap').querySelector('button.hint');if(c)c.onclick=()=>{$$('.mine',svg).forEach(x=>x.remove());auto.style.display='none'}});
 
+/* messages travel through the system, one at a time */
+$$('.trace').forEach(t=>{const ms=$$('.msg',t);let tm;const play=()=>{clearTimeout(tm);t.classList.add('play');ms.forEach(m=>m.classList.remove('on','now'));let i=0;const next=()=>{ms.forEach(m=>m.classList.remove('now'));if(i>=ms.length)return t.classList.remove('play');ms[i++].classList.add('on','now');tm=setTimeout(next,1050)};tm=setTimeout(next,250)};
+ const b=$('button',t);if(calm){b.remove();return}b.onclick=play;t.addEventListener('seen',play)});
+
+/* a day in the courtyard: two pictures blend into the time between them */
+$$('.day').forEach(d=>{const im=$$('img',d),r=$('input',d),lit=JSON.parse(d.dataset.lit);let used=false;
+ const set=m=>{const k=(m-390)/40,i=Math.min(im.length-1,Math.floor(k)),f=k-i;im.forEach((x,n)=>x.style.opacity=n===i?1:n===i+1?f:0);const c=`${Math.floor(m/60)}:${String(Math.round(m)%60).padStart(2,'0')}`,n=lit[Math.round(m/10)*10],s=n.length?'Sun in '+(n.length>1?n.slice(0,-1).join(', ')+' and '+n[n.length-1]:n[0]):'The lamps are on';
+  $('label span',d).textContent=c;$('output',d).textContent=s;r.setAttribute('aria-valuetext',c+'. '+s)};
+ r.addEventListener('input',()=>{used=true;set(+r.value)});set(+r.value);
+ if(!calm){const go=()=>{const a=520,t0=performance.now();const f=t=>{if(used)return;const k=Math.min(1,(t-t0)/5200),m=a+(1030-a)*(k<.5?2*k*k:1-(2-2*k)**2/2);r.value=m;set(m);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();Promise.all(im.map(x=>x.decode().catch(()=>{}))).then(()=>setTimeout(go,700))}},{threshold:.5}).observe(d)}});
+
+/* the layout grid, for anyone who wants to check it */
+const gb=$('.gridb'),grid=()=>{const v=document.body.classList.toggle('show-grid');gb.setAttribute('aria-pressed',v);gb.textContent=v?'Hide the grid':'Show the grid'};
+if(gb){gb.onclick=grid;addEventListener('keydown',e=>{if(e.key==='g'&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!e.target.matches('input'))grid()})}
+
 /* before and after */
 $$('.cmp input').forEach(r=>{const s=()=>r.parentElement.style.setProperty('--p',r.value+'%');r.oninput=s;s();if(!calm)r.parentElement.addEventListener('seen',()=>{let t0=performance.now();const f=t=>{const k=(t-t0)/1500;if(k<1&&document.activeElement!==r){r.value=50+Math.sin(k*Math.PI*2)*30;s();requestAnimationFrame(f)}else if(k>=1){r.value=50;s()}};requestAnimationFrame(f)})});
 
